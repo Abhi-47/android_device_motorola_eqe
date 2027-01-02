@@ -82,3 +82,8 @@ persist.sys.wfd.virtual=0
 
 #Disable MTE Async for system server
 arm64.memtag.process.system_server=off
+
+# Infinity X About Phone
+ro.product.marketname=Motorola Edge 50 Pro
+ro.infinity.soc=Snapdragon 7 Gen 3
+ro.infinity.camera=50MP + 13MP + 10MP
